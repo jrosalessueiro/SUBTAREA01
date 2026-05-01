@@ -15,13 +15,15 @@ class User implements UserInterface, PasswordAuthenticatedUserInterface
 {
     #[ORM\Id]
     #[ORM\GeneratedValue]
+    #[ORM\Column]
+    private ?int $id = null;
+
     #[ORM\Column(length: 255)]
     private ?string $nombre = null;
 
     #[ORM\Column(length: 255)]
     private ?string $apellidos = null;
-    #[ORM\Column]
-    private ?int $id = null;
+
 
     #[ORM\Column(length: 180)]
     private ?string $email = null;
